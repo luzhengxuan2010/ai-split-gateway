@@ -1,0 +1,5 @@
+# Real config with WireGuard keys (never commit)
+config/config.yaml
+*.conf
+*.log
+.DS_Store
